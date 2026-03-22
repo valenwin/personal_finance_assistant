@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+anthropic
+sqlalchemy
+python-multipart
+pydantic
+python-dotenv
+httpx
+pytest
+pytest-asyncio
+ruff
+mypy
